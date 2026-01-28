@@ -1,0 +1,4 @@
+Name: Ogah Victor
+Matric Number: 22CG031902
+Live URL of the hosted application: https://titanicsurvivalprediction.onrender.com
+GitHub repository link: https://github.com/vickiogah/titanicsurvivalprediction
